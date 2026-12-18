@@ -129,3 +129,11 @@ h1, .page-title { font-family: Arial Black, Arial, sans-serif !important; font-s
 .btn-multi { background:linear-gradient(180deg,#ffe9a8 0%,#f5c542 40%,#b97e10 60%,#e8a91c 100%) !important; color:#241a02 !important; border:2px solid #fff2c4 !important; text-shadow:0 1px 0 rgba(255,255,255,.55); box-shadow:0 6px 0 #5c3d05,0 12px 26px rgba(0,0,0,.7),0 0 22px rgba(245,197,66,.65),inset 0 1px 0 #fff !important; }
 .btn-multi:hover,.btn-multi:focus { box-shadow:0 9px 0 #5c3d05,0 18px 34px rgba(0,0,0,.75),0 0 34px rgba(245,197,66,.9),inset 0 1px 0 #fff !important; }
 .btn-multi:active { box-shadow:0 2px 0 #5c3d05,0 5px 12px rgba(0,0,0,.6) !important; }
+
+/* PESSTORE carbon gold buttons, Multi red neon */
+.btn { background:repeating-linear-gradient(45deg,#26262a 0 8px,#121215 8px 16px) !important; color:#ffe6a0 !important; border:2px solid #f5c542 !important; border-radius:12px !important; box-shadow:0 7px 0 #4a3200,0 12px 24px rgba(0,0,0,.7),0 0 18px rgba(245,197,66,.45),inset 0 1px 0 rgba(255,255,255,.35) !important; text-shadow:0 1px 2px #000; }
+.btn:hover,.btn:focus { filter:brightness(1.22); box-shadow:0 10px 0 #4a3200,0 18px 32px rgba(0,0,0,.75),0 0 30px rgba(245,197,66,.8),inset 0 1px 0 rgba(255,255,255,.5) !important; }
+.btn:active { box-shadow:0 2px 0 #4a3200,0 5px 12px rgba(0,0,0,.6) !important; }
+.btn-multi { background:linear-gradient(180deg,#ff5a5a 0%,#c40018 45%,#6d000d 100%) !important; color:#ffffff !important; border:2px solid #ffb3b3 !important; box-shadow:0 7px 0 #3d0006,0 12px 26px rgba(0,0,0,.7),0 0 28px rgba(255,30,50,.85),inset 0 1px 0 #ffffff !important; text-shadow:0 1px 2px #000; }
+.btn-multi:hover,.btn-multi:focus { box-shadow:0 10px 0 #3d0006,0 18px 34px rgba(0,0,0,.75),0 0 42px rgba(255,30,50,1),inset 0 1px 0 #ffffff !important; }
+.btn-multi:active { box-shadow:0 2px 0 #3d0006,0 5px 12px rgba(0,0,0,.6) !important; }
