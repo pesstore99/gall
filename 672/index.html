@@ -32,7 +32,7 @@ else {
 </head>
 <body>
 <div id="menu">
-<h1 id=msgs class="page-title">PS4 6.72 FW Host v3.0 by PESSTORE</h1>
+<h1 id="msgs">PS4 6.72 FW Host v3.0 by PESSTORE</h1>
 <hr>
 <br>
 <h1 style="font-size: 18px;"><font color="green">Pass = <span id="passCounter"></span>&nbsp;&nbsp;&nbsp;&nbsp;<font color="yellow">Main Payloads</span>&nbsp;&nbsp;&nbsp;&nbsp;<font color="red">Fail = <span id="failCounter"></span></h1>
@@ -69,7 +69,7 @@ else {
 <br>
 <button class="btn" onclick="load_webact()" style="margin-left: 73px;"> Web-Activator </button>
 <button class="btn" onclick="mods_group()"> Games Mods </button>
-<button class="btn btn-alt" onclick="load_orbistlbox()"> Orbis-Toolbox </button>
+<button class="btn btn-toolbox" onclick="load_orbistlbox()"> Orbis-Toolbox </button>
 <button class="btn" onclick="load_fanthreshold()"> Fan Threshold </button><font color="white"><select id="tempC"></select>&#176;C
 <br>
 </div>
@@ -159,7 +159,7 @@ function loadScript(){getScript("jb2.js",function(){setTimeout(jailbreak2,1500);
 function load_goldhen(){
 msgs.innerHTML="Loading GoldHEN v2.4b19 ...";
 LoadedMSG="GoldHEN v2.4b19 Loaded ✔";
-PLfile="https://raw.githubusercontent.com/pesstore99/144g/main/patches/goldhen_1404.bin";
+PLfile="goldhen_2.4b19.bin";
 setTimeout(jailbreak,500);
 }
 
