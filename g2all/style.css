@@ -95,3 +95,5 @@ hr {
         background-size: 100% 100%, 100% 780px;
     }
 }
+/* PESSTORE silver metallic title */
+h1, .page-title { font-family: Arial Black, Arial, sans-serif !important; font-style: italic !important; font-weight: 900 !important; letter-spacing: 1px; background: linear-gradient(180deg,#ffffff 0%,#dfe7ee 35%,#8fa3b5 55%,#eef4f9 75%,#aebfcf 100%); -webkit-background-clip: text; background-clip: text; color: transparent !important; text-shadow: none !important; filter: drop-shadow(0 2px 2px rgba(0,0,0,.85)) drop-shadow(0 0 10px rgba(160,190,220,.45)); }
